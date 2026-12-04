@@ -1,0 +1,119 @@
+:root.theme-spirit {
+  color-scheme: dark;
+  --bg: #081d21;
+  --bg-elevated: #102d32;
+  --card-bg: #112e33;
+  --surface-overlay: #0c252a;
+  --border: #64d8df26;
+  --text-primary: #e5f5f2;
+  --text-secondary: #a1c4c4;
+  --text-tertiary: #729999;
+  --accent: #50dce8;
+  --control-bg: #123238;
+  --control-border: #65cad942;
+  --control-hover-bg: #1b434a;
+  --clickable-shadow: 0 1px 3px #0003;
+  --focus-ring: 0 0 0 3px #50dce83d;
+  --accent-green: #72dfad;
+  --accent-orange: #ffc073;
+  --accent-annotation: #dbb8ff;
+  --rec-badge-fg: #8be7b7;
+  --note: #64d3ed;
+  --note-ink: #8fe0f0;
+  --vibrancy-tint: #081d21f2;
+  --md-link: #7edeea;
+  --md-code-bg: #102c31;
+  --md-quote-fg: #a1c4c4;
+  --md-quote-border: #50dce866;
+  --md-table-border: #64d8df33;
+  --md-thead-bg: #143439;
+  --md-hr: #64d8df33;
+  --diff-add-bg: #153a30;
+  --diff-delete-bg: #46262c;
+}
+
+.theme-spirit .popup-main {
+  position: relative;
+  background-color: var(--bg);
+  background-image: radial-gradient(ellipse at 50% 0, #16515c55, transparent 65%), linear-gradient(180deg, #082228, #071b20 56%, #06191d);
+  background-size: cover;
+  background-position: center;
+}
+
+.theme-spirit .popup-main::after {
+  content: "";
+  position: absolute;
+  z-index: 30;
+  inset: 1px;
+  border: 1px solid #59dfe538;
+  border-radius: 14px;
+  box-shadow: inset 0 0 18px #29d1d10c;
+  pointer-events: none;
+}
+
+.theme-spirit .navbar {
+  background: linear-gradient(110deg, #103a40f5, #0d3439f5 55%, #12434af5);
+  border-bottom-color: #57dbe34d;
+  box-shadow: 0 3px 20px #04121566, inset 0 1px 0 #96f9f51a;
+}
+
+.theme-spirit .navbar .brand-dot {
+  width: 20px;
+  height: 22px;
+  flex: 0 0 20px;
+  border-radius: 0;
+  background: url("./spirit-flame.png") center / 140% no-repeat;
+  -webkit-mask: url("./spirit-flame-mask.svg") center / 140% no-repeat;
+  mask: url("./spirit-flame-mask.svg") center / 140% no-repeat;
+  box-shadow: none;
+  animation: none;
+}
+
+.theme-spirit .navbar .brand-dot::after { content: none; }
+.theme-spirit .navbar .brand-title { color: #c5efed; }
+.theme-spirit .session-strip { color: #acd5d4; }
+
+.theme-spirit .inbox-sidebar {
+  background: linear-gradient(180deg, #0d2e31fa, #081e22fa);
+  border-right: 1px solid #55c8d026;
+}
+
+.theme-spirit .inbox-heading {
+  color: #c9eeea;
+  border-bottom: 1px solid #5cd4da1f;
+  margin-bottom: 6px;
+}
+
+.theme-spirit .inbox-row { --inbox-ripple-color: #50dce826; }
+.theme-spirit .inbox-row.selected { background: #44cdd51c; box-shadow: inset 2px 0 0 #59dfe5, inset 0 0 0 1px #5bd6df26; }
+.theme-spirit .inbox-row:hover { background: #44cdd512; }
+.theme-spirit .inbox-row.selected:hover { background: #44cdd526; }
+.theme-spirit .inbox-dot.unread::before { background: #50dce8; box-shadow: 0 0 8px #50dce85c; animation-name: spirit-unread-dot; }
+.theme-spirit .inbox-divider { background: #4cbcc31a; }
+
+.theme-spirit .composer-dock {
+  background: #0b2429;
+  border-top-color: #57cbd42e;
+  box-shadow: 0 -8px 24px #0312153d;
+}
+
+.theme-spirit .footer {
+  background: linear-gradient(100deg, #0c292e, #0b2228);
+  border-top-color: #55ccd72e;
+  box-shadow: inset 0 -2px 0 #ba383a80;
+}
+
+.theme-spirit .btn-primary {
+  background: #64dce5;
+  border-color: #92eff1;
+  color: #06252b;
+  box-shadow: 0 2px 12px #41c7d022;
+}
+
+.theme-spirit .btn-primary:hover:not(:disabled) { background: #8aeaf0; }
+.theme-spirit .btn-primary .sc { color: #15444c; }
+.theme-spirit .inbox-arrival-dot { background: #50dce8; }
+.theme-spirit .inbox-arrival-halo { background: radial-gradient(circle, #3ee0df38, transparent 68%); }
+
+@keyframes spirit-unread-dot { 0%, 100% { opacity: 1; } 45% { opacity: .6; } 70% { opacity: 1; } }
+

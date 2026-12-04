@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>AskHumanLauncher</string>
+<key>CFBundleIdentifier</key><string>com.askhuman.spirit-night.launcher</string>
+<key>CFBundleName</key><string>AskHuman</string>
+<key>CFBundleDisplayName</key><string>AskHuman 灵能夜幕</string>
+<key>CFBundleIconFile</key><string>AskHuman.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.1</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

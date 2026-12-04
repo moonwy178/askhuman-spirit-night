@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "spirit-night",
+  "name": "灵能夜幕 · 黑猫套装",
+  "version": "1.0.1",
+  "platform": { "os": "macos", "architecture": "arm64", "minimumVersion": "13.0" },
+  "runtime": { "version": "0.18.3", "type": "custom-build", "pureConfigImportSupported": false },
+  "configMerge": { "general": { "popupTheme": "spirit" } },
+  "popup": {
+    "palette": "dark-teal-cyan",
+    "stylesheet": "assets/spirit-theme.css",
+    "tokens": {
+      "bg": "#081d21", "bg-elevated": "#102d32", "card-bg": "#112e33",
+      "surface-overlay": "#0c252a", "border": "#64d8df26",
+      "text-primary": "#e5f5f2", "text-secondary": "#a1c4c4", "text-tertiary": "#729999",
+      "accent": "#50dce8", "control-bg": "#123238", "control-border": "#65cad942",
+      "control-hover-bg": "#1b434a", "accent-green": "#72dfad", "accent-orange": "#ffc073",
+      "accent-annotation": "#dbb8ff", "rec-badge-fg": "#8be7b7", "note": "#64d3ed",
+      "note-ink": "#8fe0f0", "vibrancy-tint": "#081d21f2", "md-link": "#7edeea",
+      "md-code-bg": "#102c31", "md-quote-fg": "#a1c4c4", "md-quote-border": "#50dce866",
+      "md-table-border": "#64d8df33", "md-thead-bg": "#143439", "md-hr": "#64d8df33",
+      "diff-add-bg": "#153a30", "diff-delete-bg": "#46262c"
+    },
+    "brand": "assets/spirit-flame.png",
+    "brandSize": { "width": 20, "height": 22 },
+    "arrival": "assets/arrival-avatar.png",
+    "arrivalBehavior": "existing-fade-animation",
+    "persistentCharacterDecoration": false,
+    "extraHeaderHeight": 0,
+    "macosDockVisible": false,
+    "macosCommandTabVisible": false
+  },
+  "launcher": {
+    "resourceRoot": "payload/AskHuman.app/Contents/Resources",
+    "dockVisible": true,
+    "badge": "active-request-count",
+    "refreshSeconds": 5,
+    "cliPath": "~/.local/bin/AskHuman",
+    "buckets": [
+      { "minimum": 0, "maximum": 0, "image": "Todo0.png" },
+      { "minimum": 1, "maximum": 3, "image": "AppIconSource.png" },
+      { "minimum": 4, "maximum": 4, "image": "Todo4.png" },
+      { "minimum": 5, "maximum": 5, "image": "Todo5.png" },
+      { "minimum": 6, "maximum": null, "image": "Todo6.png" }
+    ]
+  },
+  "notes": [
+    "主题清单描述本套装，不能单独导入官方 AskHuman。",
+    "仅安装 popupTheme 字段；Dock 策略和素材由随附定制程序实现。",
+    "关闭主题只恢复配色，不撤销人物提醒或 Dock 定制；完整回退请卸载套装。"
+  ]
+}
